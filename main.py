@@ -8,9 +8,8 @@ to /output/entry.txt. Python 3 standard library only.
 import os
 
 LINE = (
-    "My phone died at 1% right after I typed 'I love y' \u2014 "
-    "so now my girlfriend thinks I died mid-sentence, which, "
-    "technically, I did."
+    "At 1% I typed my apology one letter per second, and my phone "
+    "still died on 'I'm sorr' \u2014 somehow worse than silence."
 )
 
 
